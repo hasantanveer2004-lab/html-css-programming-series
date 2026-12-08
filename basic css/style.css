@@ -1,0 +1,49 @@
+
+/* Body Styling */
+body {
+    background-color: lightgray;
+    font-family: Arial;
+    margin: 20px;
+}
+
+/* Heading Styling */
+h1 {
+    color: blue;
+    text-align: center;
+    font-size: 35px;
+}
+
+/* Paragraph Styling */
+p {
+    color: green;
+    font-size: 18px;
+}
+
+/* Box Styling */
+.box {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    margin: 30px auto;
+    border: 2px solid black;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 10px gray;
+}
+
+/* Button Styling */
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* List Styling */
+li {
+    color: red;
+    font-size: 20px;
+    margin: 10px;
+}

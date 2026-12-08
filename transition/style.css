@@ -1,0 +1,75 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    margin-bottom: 40px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Button Transition */
+.btn {
+    padding: 15px 30px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+
+    transition: all 0.5s ease;
+}
+
+.btn:hover {
+    background-color: red;
+    transform: scale(1.2);
+}
+
+/* Box Transition */
+.box {
+    width: 150px;
+    height: 150px;
+    background-color: orange;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: all 1s ease;
+}
+
+.box:hover {
+    background-color: green;
+    transform: rotate(45deg);
+}
+
+/* Card Transition */
+.card {
+    width: 200px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px gray;
+
+    transition: all 0.5s ease;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 10px 20px gray;
+}

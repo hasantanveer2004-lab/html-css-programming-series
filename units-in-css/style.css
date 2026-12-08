@@ -1,0 +1,65 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f2f2f2;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* Pixels */
+.px {
+    width: 300px;
+    padding: 20px;
+    background-color: lightblue;
+}
+
+/* Percentage */
+.percent {
+    width: 80%;
+    padding: 2%;
+    background-color: lightgreen;
+}
+
+/* EM */
+.em {
+    width: 20em;
+    font-size: 16px;
+    padding: 1em;
+    background-color: lightcoral;
+}
+
+.em p {
+    font-size: 2em;
+}
+
+/* REM */
+.rem {
+    width: 20rem;
+    padding: 1rem;
+    background-color: lightyellow;
+}
+
+.rem p {
+    font-size: 2rem;
+}
+
+/* VW */
+.vw {
+    width: 50vw;
+    padding: 10px;
+    background-color: lightpink;
+}
+
+/* VH */
+.vh {
+    width: 300px;
+    height: 20vh;
+    padding: 10px;
+    background-color: lightgray;
+}
