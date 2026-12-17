@@ -1,52 +1,94 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="A practical project demonstrating CSS position properties including relative, absolute, fixed and sticky positioning.">
+
     <title>CSS Position Project</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Navbar -->
+    <!-- Sticky Navigation Bar -->
     <nav class="navbar">
         <h2>My Website</h2>
-        <span>Home | About | Contact</span>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#profile">Profile</a>
+        </div>
     </nav>
 
-    <!-- Profile Card -->
-    <div class="card">
+    <!-- Main Section -->
+    <main id="home">
 
-        <div class="notification">3</div>
+        <!-- Profile Card -->
+        <section class="card" id="profile">
 
-        <div class="profile">
-            <div class="avatar">A</div>
-            <span class="online"></span>
-        </div>
+            <!-- Absolute Position Notification -->
+            <div class="notification" aria-label="3 notifications">
+                3
+            </div>
 
-        <h2>Ali Ahmed</h2>
-        <p>Frontend Developer</p>
+            <!-- Relative Position Profile -->
+            <div class="profile">
+                <div class="avatar">A</div>
 
-        <button>Follow Me</button>
+                <!-- Absolute Position Online Indicator -->
+                <span class="online" aria-label="Online"></span>
+            </div>
 
-        <div class="tag">Available</div>
+            <h2>Ali Ahmed</h2>
+            <p>Frontend Developer</p>
 
-    </div>
+            <button type="button">Follow Me</button>
 
-    <!-- Fixed Button -->
-    <button class="top-btn"
-        onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+            <!-- Absolute Position Availability Tag -->
+            <div class="tag">Available</div>
+
+        </section>
+
+        <!-- About Section -->
+        <section class="content" id="about">
+            <h2>About My Website</h2>
+
+            <p>
+                This project demonstrates different CSS position properties.
+                Each element uses positioning to control its location on
+                the webpage.
+            </p>
+
+            <h3>CSS Position Properties</h3>
+
+            <ul>
+                <li><strong>Static:</strong> Default element positioning.</li>
+                <li><strong>Relative:</strong> Moves an element from its normal position.</li>
+                <li><strong>Absolute:</strong> Positions an element relative to its positioned ancestor.</li>
+                <li><strong>Fixed:</strong> Keeps an element fixed on the screen.</li>
+                <li><strong>Sticky:</strong> Makes an element stick during scrolling.</li>
+            </ul>
+
+            <p>
+                Scroll down to explore how positioning works with different
+                elements.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Fixed Back to Top Button -->
+    <button
+        class="top-btn"
+        type="button"
+        aria-label="Back to top"
+        onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
         ↑
     </button>
-
-    <div class="content">
-        <h2>About My Website</h2>
-        <p>
-            This project demonstrates CSS position properties.
-            Scroll down to see the sticky navbar in action.
-        </p>
-    </div>
 
 </body>
 </html>
