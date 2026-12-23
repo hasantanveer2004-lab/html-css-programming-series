@@ -1,9 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn HTML and CSS layout techniques with practical examples.">
+    <meta name="author" content="Hasan Tanveer">
+
     <title>HTML Layout Techniques</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -11,16 +13,16 @@
 
     <!-- Header -->
     <header>
-        <h1>My Website</h1>
-        <p>Learning HTML Layout Techniques</p>
+        <h1>Welcome to My Website</h1>
+        <p>Explore HTML and CSS Layout Techniques</p>
     </header>
 
     <!-- Navigation -->
-    <nav>
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Services</a>
-        <a href="#">Contact</a>
+    <nav aria-label="Main Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
     </nav>
 
     <!-- Main Layout -->
@@ -28,44 +30,78 @@
 
         <!-- Sidebar -->
         <aside>
-            <h2>Sidebar</h2>
-            <p>HTML</p>
-            <p>CSS</p>
-            <p>JavaScript</p>
+            <h2>Learning Topics</h2>
+            <ul>
+                <li>HTML Basics</li>
+                <li>CSS Styling</li>
+                <li>JavaScript</li>
+                <li>Responsive Design</li>
+            </ul>
         </aside>
 
         <!-- Main Content -->
-        <main>
-            <h2>Main Content</h2>
-            <p>Welcome to my website. Here we are learning
-            different HTML and CSS layout techniques.</p>
+        <main id="home">
+
+            <section id="about">
+                <h2>About This Website</h2>
+                <p>
+                    Welcome to my learning website! Here, we explore
+                    different HTML and CSS layout techniques used
+                    to create modern and responsive websites.
+                </p>
+            </section>
 
             <!-- Grid Cards -->
-            <div class="cards">
+            <section id="services">
+                <h2>What You Will Learn</h2>
 
-                <div class="card">
-                    <h3>HTML</h3>
-                    <p>HTML creates website structure.</p>
+                <div class="cards">
+
+                    <article class="card">
+                        <h3>HTML</h3>
+                        <p>
+                            HTML provides the basic structure
+                            and content of web pages.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>CSS</h3>
+                        <p>
+                            CSS adds colors, layouts, spacing
+                            and beautiful designs to websites.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>JavaScript</h3>
+                        <p>
+                            JavaScript adds interactive features
+                            and dynamic functionality.
+                        </p>
+                    </article>
+
                 </div>
+            </section>
 
-                <div class="card">
-                    <h3>CSS</h3>
-                    <p>CSS makes websites beautiful.</p>
-                </div>
+            <!-- Additional Content -->
+            <section class="extra-content">
+                <h2>Why Learn Layout Techniques?</h2>
+                <p>
+                    Layout techniques help developers organize
+                    webpage elements using Flexbox, Grid,
+                    positioning and responsive design.
+                </p>
+            </section>
 
-                <div class="card">
-                    <h3>JavaScript</h3>
-                    <p>JavaScript makes websites interactive.</p>
-                </div>
-
-            </div>
         </main>
 
     </div>
 
     <!-- Footer -->
-    <footer>
-        <p>Copyright © 2026 My Website</p>
+    <footer id="contact">
+        <p>2026 Hasan Tanveer. All Rights Reserved.</p>
+        <p>Learning HTML & CSS | Keep Practicing!</p>
     </footer>
 
     <script src="script.js"></script>
