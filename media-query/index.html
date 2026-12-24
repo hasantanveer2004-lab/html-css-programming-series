@@ -1,41 +1,111 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CSS Media Query</title>
+
+    <meta name="description" content="Learn CSS Media Queries and responsive web design with practical examples.">
+    <meta name="author" content="Hasan Tanveer">
+
+    <title>CSS Media Queries - Responsive Design</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header>
-        <h1>Responsive Website</h1>
+    <!-- Header Section -->
+    <header class="header">
+        <h1>CSS Media Queries</h1>
+        <p>Learn Responsive Web Design with HTML and CSS</p>
     </header>
 
-    <nav>
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Services</a>
-        <a href="#">Contact</a>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
     </nav>
 
-    <div class="container">
-        <div class="box">
-            <h2>Box 1</h2>
-            <p>This is my first responsive box.</p>
-        </div>
+    <!-- Main Content -->
+    <main class="container" id="home">
 
-        <div class="box">
-            <h2>Box 2</h2>
-            <p>This is my second responsive box.</p>
-        </div>
+        <!-- Introduction -->
+        <section class="intro" id="about">
+            <h2>What Are Media Queries?</h2>
 
-        <div class="box">
-            <h2>Box 3</h2>
-            <p>This is my third responsive box.</p>
-        </div>
-    </div>
+            <p>
+                CSS Media Queries allow websites to adjust their
+                layout and styling according to different screen
+                sizes and devices.
+            </p>
+
+            <p>
+                They help developers create responsive websites
+                for mobile phones, tablets, laptops and desktops.
+            </p>
+        </section>
+
+        <!-- Responsive Cards -->
+        <section class="features" id="features">
+
+            <h2>Responsive Design Features</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>Mobile Devices</h3>
+                    <p>
+                        Media Queries make websites easy to use
+                        on small mobile screens.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Tablet Devices</h3>
+                    <p>
+                        Layouts can adjust automatically
+                        according to tablet screen sizes.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Desktop Devices</h3>
+                    <p>
+                        Websites can display wider layouts
+                        for laptops and desktop computers.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Media Query Example -->
+        <section class="example">
+            <h2>Try Responsive Design</h2>
+
+            <p>
+                Resize your browser window to see how
+                the webpage adjusts to different screen sizes.
+            </p>
+
+            <div class="responsive-box">
+                Responsive Layout
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <p>2026 Hasan Tanveer. All Rights Reserved.</p>
+        <p>Learning HTML & CSS - Responsive Web Design</p>
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
