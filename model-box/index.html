@@ -1,38 +1,105 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Modal Box</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn CSS Box Model with practical examples of margin, border, padding and content.">
+    <meta name="author" content="Hasan Tanveer">
+
+    <title>CSS Box Model - Complete Guide</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="container">
-        <h1>Modal Box Example</h1>
+    <!-- Header -->
+    <header>
+        <h1>CSS Box Model</h1>
+        <p>Understand Content, Padding, Border and Margin</p>
+    </header>
 
-        <button onclick="openModal()">Open Modal</button>
-    </div>
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#concept">Concept</a>
+        <a href="#examples">Examples</a>
+    </nav>
 
-    <div class="modal" id="myModal">
-        <div class="modal-content">
-            <span class="close" onclick="closeModal()">&times;</span>
+    <!-- Main Content -->
+    <main id="home">
 
-            <h2>Welcome!</h2>
-            <p>This is a simple modal box using HTML and CSS.</p>
+        <section class="introduction" id="concept">
+            <h2>What is CSS Box Model?</h2>
+            <p>
+                The CSS Box Model describes how every HTML element
+                is represented as a rectangular box on a webpage.
+                It consists of four important parts.
+            </p>
+        </section>
 
-            <button onclick="closeModal()">Close</button>
-        </div>
-    </div>
+        <!-- Box Model Components -->
+        <section class="components">
+            <h2>Four Components of Box Model</h2>
 
-    <script>
-        function openModal() {
-            document.getElementById("myModal").style.display = "block";
-        }
+            <div class="cards">
 
-        function closeModal() {
-            document.getElementById("myModal").style.display = "none";
-        }
-    </script>
+                <article class="card">
+                    <h3>1. Content</h3>
+                    <p>
+                        Content is the actual text, image or
+                        information inside an HTML element.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>2. Padding</h3>
+                    <p>
+                        Padding creates space between the content
+                        and the border of an element.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>3. Border</h3>
+                    <p>
+                        Border surrounds the content and padding
+                        of an HTML element.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>4. Margin</h3>
+                    <p>
+                        Margin creates space outside the border
+                        between different elements.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Practical Example -->
+        <section class="example" id="examples">
+            <h2>Practical Box Model Example</h2>
+
+            <div class="outer-box">
+                <div class="inner-box">
+                    CSS Box Model
+                </div>
+            </div>
+
+            <p>
+                This example demonstrates how content, padding,
+                border and margin work together.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Hasan Tanveer | Learning CSS Box Model</p>
+    </footer>
 
 </body>
 </html>
